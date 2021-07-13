@@ -1,1 +1,1 @@
-User guides :
+Guides utilisateurs (French) :
