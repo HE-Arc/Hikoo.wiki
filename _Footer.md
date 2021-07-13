@@ -1,1 +1,1 @@
-https://play.google.com/store/apps/details?id=ch.hearc.hikoo
+[Link to download the application](https://play.google.com/store/apps/details?id=ch.hearc.hikoo)
