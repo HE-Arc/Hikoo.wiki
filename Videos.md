@@ -11,4 +11,4 @@ Tutorials [EN] :
 - [Sports](https://youtu.be/o3FSSdSdkDg)
 
 Communication : 
-- [Hikoo presentation]()
+- [Hikoo presentation](https://youtu.be/Tswozuy4OSI)
